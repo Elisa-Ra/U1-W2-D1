@@ -27,13 +27,16 @@ let myName = 'Elisa'
 console.log(myName)
 
 /* ESERCIZIO 3
- Scrivi il codice necessario ad effettuare un addizione (una somma) dei numeri 12 e 20.
+ Scrivi il codice necessario ad effettuare un'addizione (una somma) dei numeri 12 e 20.
 */
 
 let num1 = 12
 let num2 = 20
 let somma = num1 + num2 
 console.log(somma)
+
+let somma2 = 12 + 20
+console.log(somma2)
 
 /* ESERCIZIO 4
  Crea una variable di nome "x" e assegna ad essa il numero 12.
